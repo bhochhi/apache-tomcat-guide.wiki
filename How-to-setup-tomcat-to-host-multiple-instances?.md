@@ -1,6 +1,6 @@
-This is the way I found if you want each instances to have its own copy of jvm. Follow the steps:
+###This is the way I found if you want each instances to have its own copy of jvm. Follow the steps:
 
-Tomcat set-up as multiple service instances for production environment to host webapps
+####Tomcat set-up as multiple service instances for production environment to host webapps
 -
 
 1.	Download tomcat 7 zip.
