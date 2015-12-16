@@ -1,6 +1,6 @@
 ###This is the way to have each instances will have its own copy of jvm. Follow the steps:
 
-####Tomcat set-up as multiple service instances for production environment to host webapps
+Tomcat set-up as multiple service instances for production environment to host webapps
 -
 
 1.	Download tomcat 7 zip.
@@ -29,7 +29,8 @@
 
 
 
------------Add/Modify the jvm option for tomcat instances hosted as windows service------------
+Add/Modify the jvm option for tomcat instances hosted as windows service
+----
 
 1. 	From Commandline, CD to tomcat_home/bin
 2. 	Run following command
@@ -46,24 +47,24 @@
 5. Hit Apply and restart tomcat to take an effect.
 
 
-----HOSTING BRMS into tomcat------
-1. Create the tomcat instance for BRMS as mentioned above, name it decision-wb
-2. Download the latest brms from redhat portal. 
-3. Extract the business-central.war folder from the zip and Dump the into ../instances/decision-wb/webapps as "decision-wb"
+HOSTING drools workbench into tomcat
+1. Create the tomcat instance for drools-wb as mentioned above.
+2. Download the latest drools-wb
+3. Extract the .war to drools-wb  and Dump the into ../instances/decision-wb/webapps as "drools-wb"
 4. Add following jvm options for tomcat/instances/decision-wb instance as mentioned above
 		-Dorg.guvnor.m2repo.dir=C:\.m2\repository
-		-Dorg.uberfire.metadata.index.dir=C:\decision_repo
-		-Dorg.uberfire.nio.git.dir=C:\decision_repo
-		-Dorg.uberfire.nio.git.ssh.cert.dir=c:\decision_repo
+		-Dorg.uberfire.metadata.index.dir=C:\drools-wb
+		-Dorg.uberfire.nio.git.dir=C:\drools-wb
+		-Dorg.uberfire.nio.git.ssh.cert.dir=c:\drools-wb
 		-Xms512m
 		-Xmx2048m
 		-XX:MaxPermSize=256m
 		-XX:+CMSClassUnloadingEnabled
 		-XX:+CMSPermGenSweepingEnabled
 		-XX:+HeapDumpOnOutOfMemoryError
-		-XX:HeapDumpPath=C:\tomcat\instances\decision-wb
+		-XX:HeapDumpPath=C:\tomcat\instances\drools-wb
 5. Apply and restart the service instance.
-6. Access brms with following url:
-		http://hostname:port/decision-wb
+6. Access drools-wb with following url:
+		http://hostname:port/drools-wb
 7. PS: Make sure a machine has Maven, git and JDK installed.
 
