@@ -47,7 +47,7 @@ Add/Modify the jvm option for tomcat instances hosted as windows service
 5. Hit Apply and restart tomcat to take an effect.
 
 
-HOSTING drools workbench into tomcat
+#### Bonus: Hosting drools workbench into tomcat
 1. Create the tomcat instance for drools-wb as mentioned above.
 2. Download the latest drools-wb
 3. Extract the .war to drools-wb  and Dump the into ../instances/decision-wb/webapps as "drools-wb"
