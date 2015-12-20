@@ -34,7 +34,7 @@ Add/Modify the jvm option for tomcat instances hosted as windows service
 
 1. 	From Commandline, CD to tomcat_home/bin
 2. 	Run following command
-		 ..\bin:/>tomcat7w.exe //ES/`<service name>`
+		 ..\bin:/>tomcat7w.exe //ES/service-name
 3.  when dialog box is up, select "java" 
 4. 	Append following options inside "java_options" and then click apply
 		-Xms512m
